@@ -70,6 +70,9 @@ python main.py
 * Click **Export Selected to TXT**.
 * Choose where to save the file. The exported text file will include column headers and the selected row data separated by commas.
 
+## Tutorial
+https://softwarejournal.blog/blog/simple-sqlite-database-manager-python-customtkinter/
+
 ## Built With
 
 * [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) - Modern and customizable python UI-library based on Tkinter.
